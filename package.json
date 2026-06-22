@@ -5,8 +5,6 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build && node -e \"require('fs').writeFileSync('out/.nojekyll','')\"",
-    "serve": "python serve_static.py out 8090",
-    "preview": "next build && python serve_static.py out 8090",
     "lint": "next lint"
   },
   "dependencies": {
@@ -21,7 +19,6 @@
     "next": "^14.2.33",
     "osmtogeojson": "^3.0.0-beta.5",
     "proj4": "^2.20.9",
-    "puppeteer": "^25.2.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "three": "^0.169.0"
