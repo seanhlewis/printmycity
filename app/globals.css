@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap");
+@import "mapbox-gl/dist/mapbox-gl.css";
+@import "@mapbox/mapbox-gl-draw/dist/mapbox-gl-draw.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-ink text-slate-100 font-sans antialiased;
+}
+
+/* Make the mapbox-gl-draw controls match the dark UI */
+.mapboxgl-ctrl-group {
+  @apply !bg-panel !border !border-edge !shadow-lg;
+}
+.mapboxgl-ctrl-group button + button {
+  @apply !border-t !border-edge;
+}
+.mapboxgl-ctrl-group button {
+  filter: invert(0.9) hue-rotate(180deg);
+}
+
+/* thin scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-edge rounded-full;
+}

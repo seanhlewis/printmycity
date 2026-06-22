@@ -1,0 +1,24 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+.env.local
+.env.*.local
+
+# backend
+backend/__pycache__
+backend/osm_cache
+backend/jobs
+backend/.venv
+backend/*.log
+backend/nyc_cache
+__pycache__
+
+# large generated static data (rebuild via backend/build_static_data.py).
+# Coverage + boundaries are small and kept; the building chunks/water/meshes
+# are regenerated and shipped in out/ at deploy time.
+public/nyc/*.fgb
+public/nyc/buildings/
+public/nyc/water.json
+public/nyc/meshes/
